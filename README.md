@@ -1,31 +1,69 @@
-# ARJ Space CRM - complete package (v2)
+# ARJ Group – CRM Management System
 
-Login: `https://yourdomain/index.php`  (Super Admin, Branch Manager, Sales Executive - sab yahi se)
-CRM: `/pro/`   |   Config: `config.php`   |   Database: `database/`
+A web-based CRM (Customer Relationship Management) system developed using PHP and MySQL to support business management and administrative operations.
 
-## Install / upgrade
-**A) Naya (khaali) database:** phpMyAdmin -> Import -> `database/crm_database.sql` (ek hi complete file; aapka sara purana data isme hai).
-**B) Chalta hua database upgrade:** pehle backup lo, phir is order me import karo (dobara chalane par bhi safe):
-`upgrade_01_structure.sql` -> `upgrade_02_data.sql` -> (optional) `upgrade_03_cleanup_old_tables.sql`.
-Files upload karo (config.php me apna DB), cron (optional): `*/5 * * * * php /path/pro/cron.php`
-PHP 8.1+, MariaDB 10.4+. `pro/storage/` writable ho.
+## 📌 Project Overview
 
-## Naya kya hai (aapki list ke hisaab se)
-1. **Masters (Lead Form Lists)**: City, Locality, Project Names, Lead Status, Lead Source, Possession + baaki lists - ab Edit / Delete sahi chalta hai (inline Edit).
-2. **BM/SE Added Leads** (SA menu): sirf BM/SE ki add ki hui leads; Approve / Approve & Assign / Reject (bulk). Approve ke baad hi "All Leads" me aati hain.
-3. **Employees -> Actions -> Login Dashboard**: naye tab me us BM/SE ka dashboard. Alag session, isliye SA + BM + SE ek saath login rehte hain; SA logout par ye tabs band hote hain. Top-right menu me "Login as another user (new tab)" bhi hai. Session 7 din chalta hai.
-4. BM/SE ko sirf wahi dikhta hai jo SA ne permission di (menu, pages, data, dropdown - sab alag).
-5. **Notification Settings**: har event on/off, SA/BM/SE ko kaun milega, sound, browser popup, message template + custom notification bhejna.
-6. **Theme Settings**: SA, BM, SE panel ka alag color / background / font / size / radius / dark mode (live preview). Sidebar toggle desktop par kaam karta hai. Font Awesome icons.
-7. **WhatsApp**: Templates (Meta template name + {{1}} variables jo aap chuno), Events (new lead welcome, lead assign, site visit, booking, follow-up, payment due), reminders, log, API settings.
-8. **Role Permissions**: sab BM ya sab SE ke liye ek saath permission (single user override alag).
-9. Tables me border, left-right scroll nahi. Employee dropdown / filter me Name (BM/SE) - Mobile.
-10. Global Search page hata diya; top bar ka search ab popup me live results deta hai (`/` dabaiye).
-11. Attendance Locations (SA): Google Maps link / current location + meters me radius; punch sirf radius ke andar.
-12. Excel import SA, BM, SE sab ke liye (BM/SE ki import ki hui leads approval me jaati hain). Sample file har module ka. Google Sheets page par sample downloads.
-13. Calling / Row Data: SA bulk assign. BM sirf apni team me transfer kar sakta hai; "Transferred By" dikhta hai.
-14. API Integrations: Housing, REI, 99acres, Website DB, Custom JSON - ek hi form se.
+The ARJ Group CRM Management System is designed to provide a centralized platform for managing business-related information and administrative activities.
 
-## Dhyan dein
-- Housing / REI / 99acres / WhatsApp live service se is sandbox me test nahi ho sake (parsing & duplicate check sample se test hui). Pehli baar API Integrations -> **Test connection** chalayein.
-- `crm_database.sql` me API keys aur WhatsApp token aapke purane data se aaye hain - file private rakhein.
+The system aims to simplify business workflows, organize customer information, and provide an accessible management interface.
+
+## ✨ Key Features
+
+- CRM Dashboard
+- Customer Information Management
+- Centralized Data Management
+- Administrative Interface
+- Database Integration
+- Business Operations Management
+- User-Friendly Interface
+- Responsive Web Design
+
+## 🛠️ Technologies Used
+
+- **Backend:** PHP
+- **Frontend:** HTML5, CSS3, JavaScript
+- **UI Framework:** Bootstrap
+- **Database:** MySQL
+- **Server:** Apache (XAMPP)
+
+## 💻 Installation & Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/arj-group-crm-management-system.git
+   ```
+
+2. Move the project into your XAMPP `htdocs` directory.
+
+3. Start Apache and MySQL using XAMPP.
+
+4. Create a MySQL database using phpMyAdmin.
+
+5. Import the provided database SQL file, if included.
+
+6. Configure the database connection in the project configuration file.
+
+7. Open the project in your browser:
+
+   ```text
+   http://localhost/arj_crm_final/pro/index.php
+   ```
+
+## 🎯 Project Objectives
+
+- Simplify business management operations.
+- Organize customer and business information.
+- Provide a centralized management platform.
+- Improve administrative workflow efficiency.
+
+## 👨‍💻 Developer
+
+**Anuj Kumar**
+
+Web Developer | PHP | MySQL | JavaScript
+
+---
+
+**Note:** This project was developed using PHP and MySQL for business management and CRM operations.
